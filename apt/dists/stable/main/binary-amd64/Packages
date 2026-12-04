@@ -1,0 +1,17 @@
+Package: ocpanel
+Architecture: amd64
+Version: 1.1.0-1
+Priority: optional
+Section: net
+Maintainer: Variably Constant <https://github.com/Variably-Constant/ocpanel>
+Installed-Size: 17934
+Depends: ocserv, nftables | iptables, gnutls-bin
+Filename: pool/main/o/ocpanel/ocpanel_1.1.0-1_amd64.deb
+Size: 7654842
+MD5sum: 636ed3f7290e30d3d035780e05d4770d
+SHA1: f92cecbe0375bceef6e445e09eec9e26a9d72d93
+SHA256: 355c826881f01c52630c5f9e9b7b66da4f450d7692d27cc10c61cdff6d6a4100
+SHA512: 16209f87867edd98be58e1ea0c0b7f76c9c9f4a368727ddcbf3441a61db75efcdd5862a6f465b12991d5a9a46163cdcb1d6a84eed585a09e8213f4ab86a98b8b
+Homepage: https://github.com/Variably-Constant/ocpanel
+Description: The web admin panel and user portal for an OpenConnect VPN server
+

@@ -1,0 +1,17 @@
+Package: ocpanel
+Architecture: armhf
+Version: 1.1.0-1
+Priority: optional
+Section: net
+Maintainer: Variably Constant <https://github.com/Variably-Constant/ocpanel>
+Installed-Size: 15080
+Depends: ocserv, nftables | iptables, gnutls-bin
+Filename: pool/main/o/ocpanel/ocpanel_1.1.0-1_armhf.deb
+Size: 7071218
+MD5sum: 077d14347e3884e2693b64f52bde3446
+SHA1: aaafc794e814e6765088dac878fec7f48e0b4d1c
+SHA256: 7f6e997cbb14d73f179b517b5462d0c670d9602030e7789d310afbe4372a28e6
+SHA512: 27e8fb5779206b52d67cb79891e1a0beb877f6e8dca4ab1e9b4696d6edd0d699d2396ac5ff01fac7d265b0d6735c6a5de089eb5c7f824aa89e9b94c68e39cd6f
+Homepage: https://github.com/Variably-Constant/ocpanel
+Description: The web admin panel and user portal for an OpenConnect VPN server
+
